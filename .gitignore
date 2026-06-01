@@ -1,0 +1,19 @@
+# Archivos del sistema operativo
+Thumbs.db
+.DS_Store
+
+# Archivos de configuracion local
+*.local.php
+.env
+
+# Logs
+*.log
+
+# Directorios de cache / temp
+tmp/
+cache/
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-*
